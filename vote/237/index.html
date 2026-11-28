@@ -37,10 +37,10 @@ h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-brea
 <div class="blk warn"><h3>이런 점은 조심하세요</h3><ul><li>할인율은 앱과 채널마다 달라요</li><li>수령은 크리스마스 이브와 당일에 몰려요</li></ul></div>
 <div class="blk chk"><h3>이것을 확인하세요</h3><ul><li>팀홀튼 1차 예약은 11월 30일에 마감</li><li>마감일은 브랜드 안내라 앱에서 한 번 더 확인</li></ul></div>
 <button class="swap" data-to="A">호텔 케이크 쪽도 보기</button></div>
-<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend">글에서 예약 일정 보기</a></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend/224493939563">글에서 예약 일정 보기</a></div>
 <p class="note">일반적인 정보이고 개인 상황에 따라 달라요. 최종 결정 전 해당 기관·상품 안내를 확인하세요.</p><div class="foot">달스경제</div></div><div class="toast" id="toast"></div>
 <script>
-const POST="https://blog.naver.com/todaystrend",Q="크리스마스 케이크, 어디서 살까?";const $=s=>document.querySelector(s);
+const POST="https://blog.naver.com/todaystrend/224493939563",Q="크리스마스 케이크, 어디서 살까?";const $=s=>document.querySelector(s);
 function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
 document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
 document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
