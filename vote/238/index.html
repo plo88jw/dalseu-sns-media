@@ -1,0 +1,50 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>새 주담대, 어느 금리로? - 투표</title>
+<meta name="description" content="고정금리 vs 변동금리 — 한 번 눌러 고르면 다른 분들은 어느 쪽인지 바로 보여요.">
+<meta property="og:type" content="website"><meta property="og:title" content="투표｜새 주담대, 어느 금리로?">
+<meta property="og:description" content="고정금리 vs 변동금리 — 한 번 눌러 고르면 다른 분들 선택이 바로 보여요.">
+<meta property="og:image" content="https://plo88jw.github.io/dalseu-sns-media/vote/238/card.png"><meta property="og:url" content="https://plo88jw.github.io/dalseu-sns-media/vote/238/">
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#fff9ec;--card:#fffdf5;--ink:#2a2620;--sub:#8c8372;--acc:#f7901f;--line:#eadfc3;--ok:#1b7f4b}
+@media(prefers-color-scheme:dark){:root{--bg:#1d1a14;--card:#27231b;--ink:#f3ede0;--sub:#a59c88;--acc:#ffa43a;--line:#3a3427;--ok:#58c58a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,"Malgun Gothic",sans-serif;display:flex;justify-content:center}
+.wrap{width:100%;max-width:480px;padding:28px 18px 40px}
+.top{color:var(--sub);font-size:15px;text-align:center}h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 22px;word-break:keep-all}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px}
+.opt{position:relative;display:block;width:100%;border:2px solid var(--line);background:#0000;border-radius:16px;margin:10px 0;padding:0;overflow:hidden;font:inherit;color:inherit;cursor:pointer;text-align:left}
+.opt .bar{position:absolute;inset:0 auto 0 0;width:0;background:#f7901f33;transition:width .6s}
+.opt .row{position:relative;display:flex;justify-content:space-between;align-items:center;padding:18px 16px;font-size:20px;font-weight:800}
+.opt .tag{display:inline-block;min-width:28px;height:28px;line-height:28px;border-radius:14px;background:var(--acc);color:#fff;text-align:center;margin-right:10px;font-size:15px}
+.opt:active{transform:scale(.99)}.opt.mine{border-color:var(--acc)}.opt .pct{font-size:20px;color:var(--acc)}
+.voted .opt{cursor:default}.hint{text-align:center;color:var(--sub);font-size:14px;margin:12px 0 2px;min-height:20px}
+.msg{text-align:center;font-weight:700;margin:14px 0 4px;min-height:24px}
+.btns{display:flex;gap:10px;margin-top:16px}.btn{flex:1;border-radius:14px;padding:15px 8px;font:inherit;font-weight:800;font-size:17px;border:2px solid var(--line);background:var(--card);color:var(--ink);text-align:center;text-decoration:none;cursor:pointer}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:#000c;color:#fff;padding:10px 16px;border-radius:20px;font-size:14px;opacity:0;transition:.3s;pointer-events:none}.toast.on{opacity:1}
+.foot{text-align:center;color:var(--sub);font-size:12px;margin-top:22px}
+</style></head><body><div class="wrap">
+<div class="top">내 경우는 어느 쪽일까요?</div><h1>새 주담대, 어느 금리로?</h1>
+<div class="card" id="card">
+<button class="opt" data-c="A"><span class="bar"></span><span class="row"><span><span class="tag">A</span>고정금리</span><span class="pct"></span></span></button>
+<button class="opt" data-c="B"><span class="bar"></span><span class="row"><span><span class="tag">B</span>변동금리</span><span class="pct"></span></span></button>
+<div class="msg" id="msg"></div><div class="hint" id="hint">눌러서 고르면 바로 결과가 보여요</div>
+</div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend" id="back">글 다시 보기</a></div>
+<div class="foot">달스경제 · 선택은 익명으로 집계돼요</div></div><div class="toast" id="toast"></div>
+<script>
+const ID="238",Q="새 주담대, 어느 금리로?",A="고정금리",B="변동금리",POST="https://blog.naver.com/todaystrend";
+const KEY="vote_"+ID;let API="";const $=s=>document.querySelector(s);
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");setTimeout(()=>e.classList.remove("on"),2200)}
+async function call(q){if(!API)throw new Error("api");const r=await fetch(API+"?"+q,{redirect:"follow"});return r.json()}
+function show(c,n){const a=+n.A||0,b=+n.B||0,t=a+b||1,pa=Math.round(a/t*100),pb=100-pa;
+ document.querySelectorAll(".opt").forEach(o=>{const k=o.dataset.c,p=k==="A"?pa:pb;o.querySelector(".bar").style.width=p+"%";o.querySelector(".pct").textContent=p+"%";o.classList.toggle("mine",k===c)});
+ $("#card").classList.add("voted");const same=c==="A"?pa:pb;
+ $("#msg").textContent=c?`나와 같은 선택 ${same}% · 지금까지 ${a+b}명 참여`:`지금까지 ${a+b}명 참여`;
+ $("#hint").textContent=c?"친구도 어느 쪽인지 궁금하다면 공유해 보세요":""}
+async function vote(c){if(localStorage.getItem(KEY))return;try{const n=await call("action=vote&id="+ID+"&c="+c);localStorage.setItem(KEY,c);show(c,n)}catch(e){$("#hint").textContent="잠시 투표를 받을 수 없어요. 잠시 후 다시 눌러 주세요"}}
+async function share(){const my=localStorage.getItem(KEY);const text=Q+" "+A+" vs "+B+(my?" — 나는 "+(my==="A"?A:B):"");
+ if(navigator.share){try{await navigator.share({title:Q,text:text,url:POST});return}catch(e){if(e&&e.name==="AbortError")return}}
+ try{await navigator.clipboard.writeText(POST);toast("글 주소를 복사했어요. 카카오톡·메신저에 붙여넣으세요")}catch(e){prompt("글 주소를 복사하세요",POST)}}
+document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>vote(o.dataset.c)));$("#share").addEventListener("click",share);
+fetch("../config.json").then(r=>r.json()).then(j=>{API=j.api||"";const mine=localStorage.getItem(KEY);if(mine)call("action=get&id="+ID).then(n=>show(mine,n)).catch(()=>{});}).catch(()=>{});
+</script></body></html>
