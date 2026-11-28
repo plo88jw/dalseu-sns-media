@@ -37,10 +37,10 @@ h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-brea
 <div class="blk warn"><h3>이런 점은 조심하세요</h3><ul><li>완화된 기준은 내년 4월 정산부터 적용될 것으로 보여요(확정은 아니에요)</li><li>최저보험료는 해마다 바뀌고 신청 방법은 달라질 수 있어요</li></ul></div>
 <div class="blk chk"><h3>이것을 확인하세요</h3><ul><li>정산 고지가 나오면 공단 안내에서 분할납부 신청 방법 확인</li><li>내 추가 납부액이 최저보험료를 넘는지</li></ul></div>
 <button class="swap" data-to="A">미리 따로 모아 둔다 쪽도 보기</button></div>
-<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend">글에서 금액표 보기</a></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend/224493939343">글에서 금액표 보기</a></div>
 <p class="note">일반적인 정보이고 개인 상황에 따라 달라요. 최종 결정 전 해당 기관·상품 안내를 확인하세요.</p><div class="foot">달스경제</div></div><div class="toast" id="toast"></div>
 <script>
-const POST="https://blog.naver.com/todaystrend",Q="성과급 건보료, 어떻게 대비할까?";const $=s=>document.querySelector(s);
+const POST="https://blog.naver.com/todaystrend/224493939343",Q="성과급 건보료, 어떻게 대비할까?";const $=s=>document.querySelector(s);
 function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
 document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
 document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
