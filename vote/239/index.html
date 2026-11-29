@@ -1,0 +1,51 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>12월 카드, 어느 쪽에 몰까요? - 내 선택 확인</title>
+<meta name="description" content="총급여 낮은 쪽 vs 총급여 높은 쪽 — 눌러서 고르면 내 선택에 맞는 장점·주의점·확인할 것이 바로 나와요.">
+<meta property="og:type" content="website"><meta property="og:title" content="12월 카드, 어느 쪽에 몰까요?｜눌러서 내 선택 확인">
+<meta property="og:description" content="총급여 낮은 쪽 vs 총급여 높은 쪽 — 고르면 장점·주의점·확인할 것이 바로 나와요.">
+<meta property="og:image" content="https://plo88jw.github.io/dalseu-sns-media/vote/239/card2.png"><meta property="og:url" content="https://plo88jw.github.io/dalseu-sns-media/vote/239/"><meta name="robots" content="noindex">
+<style>
+:root{--bg:#fff9ec;--card:#fffdf5;--ink:#2a2620;--sub:#8c8372;--acc:#f7901f;--line:#eadfc3;--good:#1b7f4b;--warn:#b25a00;--chk:#1456d8}
+@media(prefers-color-scheme:dark){:root{--bg:#1d1a14;--card:#27231b;--ink:#f3ede0;--sub:#a59c88;--acc:#ffa43a;--line:#3a3427;--good:#58c58a;--warn:#ffb15e;--chk:#7fb0ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,"Malgun Gothic",sans-serif;display:flex;justify-content:center}
+.wrap{width:100%;max-width:480px;padding:26px 18px 44px}.top{color:var(--sub);font-size:15px;text-align:center}
+h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-break:keep-all}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:16px}
+.opt{display:flex;align-items:center;width:100%;border:2px solid var(--line);background:#0000;border-radius:16px;margin:9px 0;padding:17px 16px;font:inherit;font-size:20px;font-weight:800;color:inherit;cursor:pointer;text-align:left}
+.opt .tag{display:inline-block;min-width:28px;height:28px;line-height:28px;border-radius:14px;background:var(--acc);color:#fff;text-align:center;margin-right:12px;font-size:15px}
+.opt.on{border-color:var(--acc);background:#f7901f22}.opt:active{transform:scale(.99)}.hint{text-align:center;color:var(--sub);font-size:14px;margin:12px 0 2px}
+.res{display:none;margin-top:16px}.res.on{display:block}
+.lead{font-size:18px;font-weight:800;line-height:1.5;margin:0 0 12px;word-break:keep-all}
+.blk{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0;background:var(--card)}
+.blk h3{margin:0 0 6px;font-size:15px}.blk ul{margin:0;padding-left:20px}.blk li{margin:4px 0;line-height:1.5;word-break:keep-all}
+.good h3{color:var(--good)}.warn h3{color:var(--warn)}.chk h3{color:var(--chk)}
+.note{color:var(--sub);font-size:13px;line-height:1.5;margin:10px 2px}
+.btns{display:flex;gap:10px;margin-top:14px}.btn{flex:1;border-radius:14px;padding:15px 8px;font:inherit;font-weight:800;font-size:16px;border:2px solid var(--line);background:var(--card);color:var(--ink);text-align:center;text-decoration:none;cursor:pointer}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}.swap{display:block;margin:12px auto 0;background:none;border:0;color:var(--acc);font:inherit;font-weight:700;font-size:15px;cursor:pointer;text-decoration:underline}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:#000c;color:#fff;padding:10px 16px;border-radius:20px;font-size:14px;opacity:0;transition:.3s;pointer-events:none}.toast.on{opacity:1}
+.foot{text-align:center;color:var(--sub);font-size:12px;margin-top:22px}
+</style></head><body><div class="wrap">
+<div class="top">내 경우는 어느 쪽일까요?</div><h1>12월 카드, 어느 쪽에 몰까요?</h1>
+<div class="card"><button class="opt" data-c="A"><span class="tag">A</span>총급여 낮은 쪽</button><button class="opt" data-c="B"><span class="tag">B</span>총급여 높은 쪽</button>
+<div class="hint" id="hint">눌러서 고르면 내 선택에 맞는 확인 포인트가 나와요</div></div>
+<div class="res" data-c="A"><p class="lead">총급여가 낮은 쪽은 25% 문턱이 낮아서 먼저 넘기기 쉬워요.</p>
+<div class="blk good"><h3>이런 점이 좋아요</h3><ul><li>총급여 4천만 원이면 문턱이 1,000만 원이에요</li><li>문턱을 넘겼다면 12월 사용액이 전부 공제돼요</li><li>사례에서 이쪽에 2,800만 원이면 환급 44만 5,500원</li></ul></div>
+<div class="blk warn"><h3>이런 점은 조심하세요</h3><ul><li>아직 문턱 아래면 12월 사용액도 공제가 0원이에요</li><li>연 공제 한도 300만 원이 차면 더 늘지 않아요</li></ul></div>
+<div class="blk chk"><h3>이것을 확인하세요</h3><ul><li>홈택스 미리보기로 올해 카드 사용액 확인</li><li>총급여의 25% 문턱까지 남은 금액</li><li>한도 300만 원이 찼는지</li></ul></div>
+<button class="swap" data-to="B">총급여 높은 쪽 쪽도 보기</button></div><div class="res" data-c="B"><p class="lead">총급여가 높은 쪽은 문턱이 높아서 이미 넘겼는지가 중요해요.</p>
+<div class="blk good"><h3>이런 점이 좋아요</h3><ul><li>문턱을 넘겼다면 12월 사용액이 전부 공제돼요</li><li>넘긴 뒤 체크카드·현금영수증은 공제율이 30%예요</li></ul></div>
+<div class="blk warn"><h3>이런 점은 조심하세요</h3><ul><li>총급여 6천만 원이면 문턱이 1,500만 원이에요</li><li>문턱을 못 넘기면 사용액은 한 푼도 공제가 안 돼요</li><li>사례에서 이쪽에 2,800만 원이면 환급 32만 1,750원</li></ul></div>
+<div class="blk chk"><h3>이것을 확인하세요</h3><ul><li>총급여의 25% 문턱을 이미 넘겼는지</li><li>올해 카드 사용액이 문턱까지 얼마 남았는지</li><li>총급여 7천만 원 이하인지(한도 300만 원 기준)</li></ul></div>
+<button class="swap" data-to="A">총급여 낮은 쪽 쪽도 보기</button></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend">글에서 표로 비교해 보기</a></div>
+<p class="note">환급액은 15% 구간·신용카드 가정이에요. 개인 상황에 따라 달라서 홈택스 미리보기와 국세청 상담센터(126)에서 확인해 주세요.</p><div class="foot">달스경제</div></div><div class="toast" id="toast"></div>
+<script>
+const POST="https://blog.naver.com/todaystrend",Q="12월 카드, 어느 쪽에 몰까요?";const $=s=>document.querySelector(s);
+function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
+document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
+document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");setTimeout(()=>e.classList.remove("on"),2200)}
+async function share(){if(navigator.share){try{await navigator.share({title:Q,text:Q,url:POST});return}catch(e){if(e&&e.name==="AbortError")return}}
+ try{await navigator.clipboard.writeText(POST);toast("글 주소를 복사했어요. 카카오톡·메신저에 붙여넣으세요")}catch(e){prompt("글 주소를 복사하세요",POST)}}
+$("#share").addEventListener("click",share);
+</script></body></html>
