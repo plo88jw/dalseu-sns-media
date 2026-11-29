@@ -37,10 +37,10 @@ h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-brea
 <div class="blk warn"><h3>이런 점은 조심하세요</h3><ul><li>총급여 6천만 원이면 문턱이 1,500만 원이에요</li><li>문턱을 못 넘기면 사용액은 한 푼도 공제가 안 돼요</li><li>사례에서 이쪽에 2,800만 원이면 환급 32만 1,750원</li></ul></div>
 <div class="blk chk"><h3>이것을 확인하세요</h3><ul><li>총급여의 25% 문턱을 이미 넘겼는지</li><li>올해 카드 사용액이 문턱까지 얼마 남았는지</li><li>총급여 7천만 원 이하인지(한도 300만 원 기준)</li></ul></div>
 <button class="swap" data-to="A">총급여 낮은 쪽 쪽도 보기</button></div>
-<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend">글에서 표로 비교해 보기</a></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend/224495332288">글에서 표로 비교해 보기</a></div>
 <p class="note">환급액은 15% 구간·신용카드 가정이에요. 개인 상황에 따라 달라서 홈택스 미리보기와 국세청 상담센터(126)에서 확인해 주세요.</p><div class="foot">달스경제</div></div><div class="toast" id="toast"></div>
 <script>
-const POST="https://blog.naver.com/todaystrend",Q="12월 카드, 어느 쪽에 몰까요?";const $=s=>document.querySelector(s);
+const POST="https://blog.naver.com/todaystrend/224495332288",Q="12월 카드, 어느 쪽에 몰까요?";const $=s=>document.querySelector(s);
 function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
 document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
 document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
