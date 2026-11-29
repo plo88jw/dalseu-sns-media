@@ -37,10 +37,10 @@ h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-brea
 <div class="blk warn"><h3>이런 점은 조심하세요</h3><ul><li>정부안 그대로면 세대원 전원 실거주가 필요해요</li><li>가족이 따로 사는 집은 영향을 받을 수 있어요</li></ul></div>
 <div class="blk chk"><h3>이것을 확인하세요</h3><ul><li>국회 결과와 시행령이 나왔는지</li><li>갈아타기가 새 대출로 보이는지 시행령 확인</li><li>세대원 전체 주소지와 거주 현황</li></ul></div>
 <button class="swap" data-to="A">올해까지 대출 쪽도 보기</button></div>
-<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend">글에서 표로 비교해 보기</a></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend/224495331893">글에서 표로 비교해 보기</a></div>
 <p class="note">정부안은 확정 전이고 한도와 요건은 대출 계약마다 달라요. 개인 상황에 따라 다르니 은행이나 국세청 상담센터(126)에 확인해 주세요.</p><div class="foot">달스경제</div></div><div class="toast" id="toast"></div>
 <script>
-const POST="https://blog.naver.com/todaystrend",Q="내 주담대는 어느 쪽일까요?";const $=s=>document.querySelector(s);
+const POST="https://blog.naver.com/todaystrend/224495331893",Q="내 주담대는 어느 쪽일까요?";const $=s=>document.querySelector(s);
 function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
 document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
 document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
