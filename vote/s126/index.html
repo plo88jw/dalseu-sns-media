@@ -37,10 +37,10 @@ h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-brea
 <div class="blk warn"><h3>이런 경우엔 다시 생각하세요</h3><ul><li>적립이 적으면 회비가 더 클 수 있어요</li><li>적립률·한도는 가입 화면 확인이 필요해요</li></ul></div>
 <div class="blk chk"><h3>가입 전 체크리스트</h3><ul><li>한 달에 받는 적립이 얼마인가요?</li><li>연간 이용권 조건을 확인했나요?</li><li>고른 혜택이 겹치지 않나요?</li></ul></div>
 <button class="swap" data-to="A">쿠팡 와우 쪽도 보기</button></div>
-<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw">글에서 1년 총비용 표 보기</a></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw/224501916480">글에서 1년 총비용 표 보기</a></div>
 <p class="note">요금과 혜택은 바뀔 수 있어요. 가입 화면에서 확인하세요. 배송 횟수와 적립 금액은 가정한 값이에요.</p><div class="foot">따져주는 언니</div></div><div class="toast" id="toast"></div>
 <script>
-const POST="https://blog.naver.com/silvercaw",Q="와우 vs 네이버플러스, 1년 총비용?";const $=s=>document.querySelector(s);
+const POST="https://blog.naver.com/silvercaw/224501916480",Q="와우 vs 네이버플러스, 1년 총비용?";const $=s=>document.querySelector(s);
 function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
 document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
 document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
