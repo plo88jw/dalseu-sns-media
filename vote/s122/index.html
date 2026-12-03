@@ -37,10 +37,10 @@ h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-brea
 <div class="blk warn"><h3>이런 경우엔 다시 생각하세요</h3><ul><li>소분과 냉동에 손이 가요</li><li>냉동실 자리가 필요해요</li></ul></div>
 <div class="blk chk"><h3>사기 전 체크리스트</h3><ul><li>냉동실이 영하 18℃ 이하인가요?</li><li>한 끼 분량 용기가 있나요?</li><li>한 번 데운 밥을 다시 얼리지 않나요?</li></ul></div>
 <button class="swap" data-to="A">계속 보온 쪽도 보기</button></div>
-<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw">글에서 계산 표 보기</a></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw/224501915219">글에서 계산 표 보기</a></div>
 <p class="note">시간·전력·금액은 가정한 값이에요. 영유아·환자 식사는 전문가와 먼저 상담하세요.</p><div class="foot">따져주는 언니</div></div><div class="toast" id="toast"></div>
 <script>
-const POST="https://blog.naver.com/silvercaw",Q="밥솥 보온, 계속 켤까 소분할까?";const $=s=>document.querySelector(s);
+const POST="https://blog.naver.com/silvercaw/224501915219",Q="밥솥 보온, 계속 켤까 소분할까?";const $=s=>document.querySelector(s);
 function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
 document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
 document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
