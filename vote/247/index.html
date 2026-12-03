@@ -37,10 +37,10 @@ h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-brea
 <div class="blk warn"><h3>이런 점은 조심하세요</h3><ul><li>쌓아 두는 몫이 줄면 대비 규모도 달라질 수 있어요</li><li>지방교부세 배분 방식도 함께 협상 쟁점이에요</li></ul></div>
 <div class="blk chk"><h3>이것을 확인하세요</h3><ul><li>국채 상환에 얼마가 정해지는지</li><li>지방교부세 보전 방식이 어떻게 정리되는지</li></ul></div>
 <button class="swap" data-to="A">기금으로 적립·투자 쪽도 보기</button></div>
-<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend">글에서 쟁점 자세히 보기</a></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend/224500368790">글에서 쟁점 자세히 보기</a></div>
 <p class="note">정부 계획과 여야 협상 상황은 바뀔 수 있어요. 본회의 결과를 확인하세요.</p><div class="foot">달스경제</div></div><div class="toast" id="toast"></div>
 <script>
-const POST="https://blog.naver.com/todaystrend",Q="나라 여윳돈, 먼저 어디에 쓸까?";const $=s=>document.querySelector(s);
+const POST="https://blog.naver.com/todaystrend/224500368790",Q="나라 여윳돈, 먼저 어디에 쓸까?";const $=s=>document.querySelector(s);
 function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
 document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
 document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
