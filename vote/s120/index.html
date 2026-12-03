@@ -37,10 +37,10 @@ h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-brea
 <div class="blk warn"><h3>이런 경우엔 다시 생각하세요</h3><ul><li>밀폐된 텐트에서 쓰려는 분</li><li>잘 때 난방기구를 켜 두려는 분</li></ul></div>
 <div class="blk chk"><h3>사기 전 체크리스트</h3><ul><li>KFI 형식승인(KC 인증) 표기</li><li>경보 음량 70dB 이상 표기</li><li>경보기를 천장 가까이에 달 수 있는지</li></ul></div>
 <button class="swap" data-to="A">보온 용품 중심 쪽도 보기</button></div>
-<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw">글에서 기준 자세히 보기</a></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw/224500508798">글에서 기준 자세히 보기</a></div>
 <p class="note">일반 정보이고 사용 환경에 따라 달라요. 경보기가 있어도 텐트 안 난방기구 사용이 안전해지는 건 아니에요.</p><div class="foot">따져주는 언니</div></div><div class="toast" id="toast"></div>
 <script>
-const POST="https://blog.naver.com/silvercaw",Q="겨울 캠핑 텐트 안 난방, 어떻게 할까요?";const $=s=>document.querySelector(s);
+const POST="https://blog.naver.com/silvercaw/224500508798",Q="겨울 캠핑 텐트 안 난방, 어떻게 할까요?";const $=s=>document.querySelector(s);
 function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
 document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
 document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
