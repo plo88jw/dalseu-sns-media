@@ -37,10 +37,10 @@ h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-brea
 <div class="blk warn"><h3>이런 점은 조심하세요</h3><ul><li>요금은 회사·시간대마다 달라요</li><li>KB 안내 예시는 일요일 새벽 배터리 충전 27,500원</li></ul></div>
 <div class="blk chk"><h3>이것을 확인하세요</h3><ul><li>부르기 전에 총 출장 요금</li><li>야간·휴일 할증이 붙는지</li><li>교체가 필요한지 점검 여부</li></ul></div>
 <button class="swap" data-to="A">보험 긴급출동 쪽도 보기</button></div>
-<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend">글에서 횟수표 보기</a></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend/224498920761">글에서 횟수표 보기</a></div>
 <p class="note">보험사·상품마다 달라요. 가입한 보험사의 안내와 증권을 확인하세요.</p><div class="foot">달스경제</div></div><div class="toast" id="toast"></div>
 <script>
-const POST="https://blog.naver.com/todaystrend",Q="배터리 방전, 먼저 뭘 부를까?";const $=s=>document.querySelector(s);
+const POST="https://blog.naver.com/todaystrend/224498920761",Q="배터리 방전, 먼저 뭘 부를까?";const $=s=>document.querySelector(s);
 function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
 document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
 document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
