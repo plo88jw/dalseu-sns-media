@@ -37,10 +37,10 @@ h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-brea
 <div class="blk warn"><h3>이런 경우엔 다시 생각하세요</h3><ul><li>다른 세정제와 섞어 쓸 분</li><li>바르는 시간과 헹굼법을 안 볼 분</li></ul></div>
 <div class="blk chk"><h3>사기 전 체크리스트</h3><ul><li>다른 제품과 섞지 말라는 표기가 있나요?</li><li>마스크·장갑이 필요한지 라벨로 봤나요?</li><li>바르는 시간과 헹굼법을 확인했나요?</li></ul></div>
 <button class="swap" data-to="A">직접 희석 쪽도 보기</button></div>
-<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw">글에서 희석 비율 보기</a></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw/224501917735">글에서 희석 비율 보기</a></div>
 <p class="note">일반 정보예요. 몸이 이상하면 병원이나 119에 문의하세요. 락스 가격은 가정한 값이에요.</p><div class="foot">따져주는 언니</div></div><div class="toast" id="toast"></div>
 <script>
-const POST="https://blog.naver.com/silvercaw",Q="락스 곰팡이, 직접 희석 vs 전용제?";const $=s=>document.querySelector(s);
+const POST="https://blog.naver.com/silvercaw/224501917735",Q="락스 곰팡이, 직접 희석 vs 전용제?";const $=s=>document.querySelector(s);
 function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
 document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
 document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
