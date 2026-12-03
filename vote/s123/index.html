@@ -37,10 +37,10 @@ h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-brea
 <div class="blk warn"><h3>이런 경우엔 다시 생각하세요</h3><ul><li>1L당 단가는 더 높을 수 있어요</li><li>시험을 여러 번 하면 비용이 쌓여요</li></ul></div>
 <div class="blk chk"><h3>사기 전 체크리스트</h3><ul><li>1L당 단가를 계산했나요?</li><li>시험할 종류와 순서를 정했나요?</li><li>화장실을 피하면 수의사와 상담할 건가요?</li></ul></div>
 <button class="swap" data-to="A">큰 포대 대용량 쪽도 보기</button></div>
-<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw">글에서 단가 계산 표 보기</a></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw/224501917091">글에서 단가 계산 표 보기</a></div>
 <p class="note">가격은 가정한 값이에요. 고양이가 화장실을 피하거나 기침·재채기 등 이상이 이어지면 수의사와 상담하세요.</p><div class="foot">따져주는 언니</div></div><div class="toast" id="toast"></div>
 <script>
-const POST="https://blog.naver.com/silvercaw",Q="고양이 모래, 큰 포대 vs 소포장?";const $=s=>document.querySelector(s);
+const POST="https://blog.naver.com/silvercaw/224501917091",Q="고양이 모래, 큰 포대 vs 소포장?";const $=s=>document.querySelector(s);
 function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
 document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
 document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
