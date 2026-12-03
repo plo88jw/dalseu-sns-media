@@ -37,10 +37,10 @@ h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-brea
 <div class="blk warn"><h3>이런 경우엔 다시 생각하세요</h3><ul><li>허용 여부를 아직 확인하지 않은 분</li><li>일반 충전식이 약 1.2V인 걸 몰랐던 분</li></ul></div>
 <div class="blk chk"><h3>사기 전 체크리스트</h3><ul><li>제조사가 충전식을 허용하나요?</li><li>충전식 전압이 설명서 범위인가요?</li><li>일부만 바꾸지 않고 전부 같은 것으로 맞췄나요?</li></ul></div>
 <button class="swap" data-to="A">알카라인 쪽도 보기</button></div>
-<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw">글에서 확인할 점 보기</a></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw/224501914575">글에서 확인할 점 보기</a></div>
 <p class="note">일반 정보이고 모델마다 달라요. 설명서와 제조사 고객센터를 먼저 확인하세요. 건전지 가격은 가정한 값이에요.</p><div class="foot">따져주는 언니</div></div><div class="toast" id="toast"></div>
 <script>
-const POST="https://blog.naver.com/silvercaw",Q="도어락 건전지, 알카라인 vs 충전식?";const $=s=>document.querySelector(s);
+const POST="https://blog.naver.com/silvercaw/224501914575",Q="도어락 건전지, 알카라인 vs 충전식?";const $=s=>document.querySelector(s);
 function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
 document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
 document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
