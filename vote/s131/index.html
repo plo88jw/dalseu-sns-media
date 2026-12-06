@@ -37,10 +37,10 @@ h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-brea
 <div class="blk warn"><h3>이런 경우엔 다시 생각하세요</h3><ul><li>월 400kWh 근처인 분</li><li>예열까지 매번 하는 분</li></ul></div>
 <div class="blk chk"><h3>사기 전 체크리스트</h3><ul><li>예열을 하는 제품인가요?</li><li>월 kWh가 400을 넘지 않나요?</li><li>에어컨·난방이 겹치는 달인가요?</li></ul></div>
 <button class="swap" data-to="A">주 3회 쓰기 쪽도 보기</button></div>
-<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw">글에서 계산 표 보기</a></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw/224503305365">글에서 계산 표 보기</a></div>
 <p class="note">소비전력·시간·횟수는 가정한 값이에요. 실제 요금은 고지서와 제품 설명서를 확인하세요.</p><div class="foot">따져주는 언니</div></div><div class="toast" id="toast"></div>
 <script>
-const POST="https://blog.naver.com/silvercaw",Q="에어프라이어, 매일 vs 주 3회?";const $=s=>document.querySelector(s);
+const POST="https://blog.naver.com/silvercaw/224503305365",Q="에어프라이어, 매일 vs 주 3회?";const $=s=>document.querySelector(s);
 function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
 document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
 document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
