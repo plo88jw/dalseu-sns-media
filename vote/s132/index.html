@@ -37,10 +37,10 @@ h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-brea
 <div class="blk warn"><h3>이런 경우엔 다시 생각하세요</h3><ul><li>기내에서 바로 써야 하는 분</li><li>인화성 스프레이를 넣으려는 분</li></ul></div>
 <div class="blk chk"><h3>사기 전 체크리스트</h3><ul><li>스프레이가 인화성이 아닌가요?</li><li>스프레이 합계가 2L 범위인가요?</li><li>새지 않게 포장했나요?</li></ul></div>
 <button class="swap" data-to="A">덜어서 기내에 쪽도 보기</button></div>
-<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw">글에서 확인할 점 보기</a></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw/224503305929">글에서 확인할 점 보기</a></div>
 <p class="note">일반 정보이고 노선·항공사마다 달라요. 예약한 항공사와 공항 안내를 먼저 확인하세요.</p><div class="foot">따져주는 언니</div></div><div class="toast" id="toast"></div>
 <script>
-const POST="https://blog.naver.com/silvercaw",Q="기내 액체류, 덜어 갈까 위탁할까?";const $=s=>document.querySelector(s);
+const POST="https://blog.naver.com/silvercaw/224503305929",Q="기내 액체류, 덜어 갈까 위탁할까?";const $=s=>document.querySelector(s);
 function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
 document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
 document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
