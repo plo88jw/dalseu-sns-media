@@ -37,10 +37,10 @@ h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-brea
 <div class="blk warn"><h3>이런 경우엔 다시 생각하세요</h3><ul><li>지원 기기와 통신사 잠금을 먼저 확인해요</li><li>설치 뒤 다른 기기로 옮기기 어려울 수 있어요</li></ul></div>
 <div class="blk chk"><h3>사기 전 체크리스트</h3><ul><li>폰 설정에서 이심 지원을 확인했나요?</li><li>설치 시점과 유효기간 기준을 읽었나요?</li><li>데이터를 다 쓴 뒤 처리를 확인했나요?</li></ul></div>
 <button class="swap" data-to="A">통신사 로밍 쪽도 보기</button></div>
-<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw">글에서 계산 표 보기</a></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw/224506610403">글에서 계산 표 보기</a></div>
 <p class="note">요금은 모두 가정한 값이에요. 상품과 통신사 안내를 먼저 확인하세요.</p><div class="foot">따져주는 언니</div></div><div class="toast" id="toast"></div>
 <script>
-const POST="https://blog.naver.com/silvercaw",Q="해외 데이터, 로밍 vs 이심?";const $=s=>document.querySelector(s);
+const POST="https://blog.naver.com/silvercaw/224506610403",Q="해외 데이터, 로밍 vs 이심?";const $=s=>document.querySelector(s);
 function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
 document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
 document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
