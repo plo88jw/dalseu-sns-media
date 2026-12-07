@@ -37,10 +37,10 @@ h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-brea
 <div class="blk warn"><h3>이런 경우엔 다시 생각하세요</h3><ul><li>규격과 모델명을 아직 모르는 분</li><li>표기 문구만 보고 고르려는 분</li></ul></div>
 <div class="blk chk"><h3>사기 전 체크리스트</h3><ul><li>설명서의 교체 주기를 확인했나요?</li><li>기존 필터와 규격·모델명을 대조했나요?</li><li>교체한 날짜를 메모해 둘 건가요?</li></ul></div>
 <button class="swap" data-to="A">헤드 청소 먼저 쪽도 보기</button></div>
-<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw">글에서 확인할 점 보기</a></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw/224506610078">글에서 확인할 점 보기</a></div>
 <p class="note">일반 정보이고 제품마다 달라요. 설명서와 제조사 고객센터를 먼저 확인하세요. 필터 가격과 물 사용량은 가정한 값이에요.</p><div class="foot">따져주는 언니</div></div><div class="toast" id="toast"></div>
 <script>
-const POST="https://blog.naver.com/silvercaw",Q="헤드 청소 먼저 vs 교체 먼저?";const $=s=>document.querySelector(s);
+const POST="https://blog.naver.com/silvercaw/224506610078",Q="헤드 청소 먼저 vs 교체 먼저?";const $=s=>document.querySelector(s);
 function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
 document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
 document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
