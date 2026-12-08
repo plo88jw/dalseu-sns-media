@@ -1,0 +1,51 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>최적요금제, 바꿀까요? - 내 선택 확인</title>
+<meta name="description" content="이용량 맞으면 변경 vs 지금 요금제 유지 — 눌러서 고르면 내 선택에 맞는 장점·주의점·확인할 것이 바로 나와요.">
+<meta property="og:type" content="website"><meta property="og:title" content="최적요금제, 바꿀까요?｜눌러서 내 선택 확인">
+<meta property="og:description" content="이용량 맞으면 변경 vs 지금 요금제 유지 — 고르면 장점·주의점·확인할 것이 바로 나와요.">
+<meta property="og:image" content="https://plo88jw.github.io/dalseu-sns-media/vote/266/card2.png"><meta property="og:url" content="https://plo88jw.github.io/dalseu-sns-media/vote/266/"><meta name="robots" content="noindex">
+<style>
+:root{--bg:#fff9ec;--card:#fffdf5;--ink:#2a2620;--sub:#8c8372;--acc:#f7901f;--line:#eadfc3;--good:#1b7f4b;--warn:#b25a00;--chk:#1456d8}
+@media(prefers-color-scheme:dark){:root{--bg:#1d1a14;--card:#27231b;--ink:#f3ede0;--sub:#a59c88;--acc:#ffa43a;--line:#3a3427;--good:#58c58a;--warn:#ffb15e;--chk:#7fb0ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,"Malgun Gothic",sans-serif;display:flex;justify-content:center}
+.wrap{width:100%;max-width:480px;padding:26px 18px 44px}.top{color:var(--sub);font-size:15px;text-align:center}
+h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-break:keep-all}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:16px}
+.opt{display:flex;align-items:center;width:100%;border:2px solid var(--line);background:#0000;border-radius:16px;margin:9px 0;padding:17px 16px;font:inherit;font-size:20px;font-weight:800;color:inherit;cursor:pointer;text-align:left}
+.opt .tag{display:inline-block;min-width:28px;height:28px;line-height:28px;border-radius:14px;background:var(--acc);color:#fff;text-align:center;margin-right:12px;font-size:15px}
+.opt.on{border-color:var(--acc);background:#f7901f22}.opt:active{transform:scale(.99)}.hint{text-align:center;color:var(--sub);font-size:14px;margin:12px 0 2px}
+.res{display:none;margin-top:16px}.res.on{display:block}
+.lead{font-size:18px;font-weight:800;line-height:1.5;margin:0 0 12px;word-break:keep-all}
+.blk{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0;background:var(--card)}
+.blk h3{margin:0 0 6px;font-size:15px}.blk ul{margin:0;padding-left:20px}.blk li{margin:4px 0;line-height:1.5;word-break:keep-all}
+.good h3{color:var(--good)}.warn h3{color:var(--warn)}.chk h3{color:var(--chk)}
+.note{color:var(--sub);font-size:13px;line-height:1.5;margin:10px 2px}
+.btns{display:flex;gap:10px;margin-top:14px}.btn{flex:1;border-radius:14px;padding:15px 8px;font:inherit;font-weight:800;font-size:16px;border:2px solid var(--line);background:var(--card);color:var(--ink);text-align:center;text-decoration:none;cursor:pointer}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}.swap{display:block;margin:12px auto 0;background:none;border:0;color:var(--acc);font:inherit;font-weight:700;font-size:15px;cursor:pointer;text-decoration:underline}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:#000c;color:#fff;padding:10px 16px;border-radius:20px;font-size:14px;opacity:0;transition:.3s;pointer-events:none}.toast.on{opacity:1}
+.foot{text-align:center;color:var(--sub);font-size:12px;margin-top:22px}
+</style></head><body><div class="wrap">
+<div class="top">내 경우는 어느 쪽일까요?</div><h1>최적요금제, 바꿀까요?</h1>
+<div class="card"><button class="opt" data-c="A"><span class="tag">A</span>이용량 맞으면 변경</button><button class="opt" data-c="B"><span class="tag">B</span>지금 요금제 유지</button>
+<div class="hint" id="hint">눌러서 고르면 내 선택에 맞는 확인 포인트가 나와요</div></div>
+<div class="res" data-c="A"><p class="lead">안내받은 최적요금제로 바꿔 보기</p>
+<div class="blk good"><h3>이런 점이 좋아요</h3><ul><li>월 요금이 줄어들 수 있어요</li><li>내 이용량에 맞춰져요</li></ul></div>
+<div class="blk warn"><h3>이런 점은 조심하세요</h3><ul><li>위약금이 생길 수 있어요</li><li>OTT 같은 혜택이 달라질 수 있어요</li></ul></div>
+<div class="blk chk"><h3>이것을 확인하세요</h3><ul><li>최근 6개월 평균 이용량</li><li>약정 잔여 기간</li></ul></div>
+<button class="swap" data-to="B">지금 요금제 유지 쪽도 보기</button></div><div class="res" data-c="B"><p class="lead">안내만 확인하고 그대로 쓰기</p>
+<div class="blk good"><h3>이런 점이 좋아요</h3><ul><li>위약금 걱정이 없어요</li><li>결합·가족 혜택이 그대로예요</li></ul></div>
+<div class="blk warn"><h3>이런 점은 조심하세요</h3><ul><li>더 싼 요금제를 놓칠 수 있어요</li><li>이용량이 달라졌을 수 있어요</li></ul></div>
+<div class="blk chk"><h3>이것을 확인하세요</h3><ul><li>현재 월 요금</li><li>매달 남는 데이터 양</li></ul></div>
+<button class="swap" data-to="A">이용량 맞으면 변경 쪽도 보기</button></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend">글에서 자세히 보기</a></div>
+<p class="note">안내 시기와 방법은 통신사마다 일부 달라요. 가입한 통신사의 안내를 확인하세요.</p><div class="foot">달스경제</div></div><div class="toast" id="toast"></div>
+<script>
+const POST="https://blog.naver.com/todaystrend",Q="최적요금제, 바꿀까요?";const $=s=>document.querySelector(s);
+function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
+document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
+document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");setTimeout(()=>e.classList.remove("on"),2200)}
+async function share(){if(navigator.share){try{await navigator.share({title:Q,text:Q,url:POST});return}catch(e){if(e&&e.name==="AbortError")return}}
+ try{await navigator.clipboard.writeText(POST);toast("글 주소를 복사했어요. 카카오톡·메신저에 붙여넣으세요")}catch(e){prompt("글 주소를 복사하세요",POST)}}
+$("#share").addEventListener("click",share);
+</script></body></html>
