@@ -37,10 +37,10 @@ h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-brea
 <div class="blk warn"><h3>이런 점은 조심하세요</h3><ul><li>2028년부터 장기 공제에 한도(20억·10억)가 생겨요</li><li>기다리는 동안 집값과 세율이 달라질 수 있어요</li></ul></div>
 <div class="blk chk"><h3>이것을 확인하세요</h3><ul><li>내 거주 기간(연 단위)</li><li>예상 양도가액이 한도 안인지</li></ul></div>
 <button class="swap" data-to="A">2027년에 팔기 쪽도 보기</button></div>
-<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend">글에서 자세히 보기</a></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend/224507823107">글에서 자세히 보기</a></div>
 <p class="note">개인 상황에 따라 달라요. 세무사나 국세청 상담(126)에 확인하세요.</p><div class="foot">달스경제</div></div><div class="toast" id="toast"></div>
 <script>
-const POST="https://blog.naver.com/todaystrend",Q="양도세, 언제 팔까요?";const $=s=>document.querySelector(s);
+const POST="https://blog.naver.com/todaystrend/224507823107",Q="양도세, 언제 팔까요?";const $=s=>document.querySelector(s);
 function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
 document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
 document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
