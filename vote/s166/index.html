@@ -37,10 +37,10 @@ h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-brea
 <div class="blk warn"><h3>이런 경우엔 다시 생각하세요</h3><ul><li>원인이 배터리인지 모르는 분</li><li>자료 백업을 안 해 둔 분</li></ul></div>
 <div class="blk chk"><h3>사기 전 체크리스트</h3><ul><li>모델명과 보증 상태를 확인했나요?</li><li>설계·완전 충전 용량을 적어 뒀나요?</li><li>중요한 자료를 백업했나요?</li></ul></div>
 <button class="swap" data-to="A">점검 먼저(지금 것 유지) 쪽도 보기</button></div>
-<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw">글에서 확인할 점 보기</a></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw/224509150927">글에서 확인할 점 보기</a></div>
 <p class="note">일반 정보이고 모델마다 달라요. 설명서와 제조사 안내를 먼저 확인하세요. 계산에 쓴 용량 값은 가정이에요.</p><div class="foot">따져주는 언니</div></div><div class="toast" id="toast"></div>
 <script>
-const POST="https://blog.naver.com/silvercaw",Q="배터리, 점검 먼저 vs 교체 상담?";const $=s=>document.querySelector(s);
+const POST="https://blog.naver.com/silvercaw/224509150927",Q="배터리, 점검 먼저 vs 교체 상담?";const $=s=>document.querySelector(s);
 function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
 document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
 document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
