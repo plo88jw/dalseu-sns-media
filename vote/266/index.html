@@ -37,10 +37,10 @@ h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-brea
 <div class="blk warn"><h3>이런 점은 조심하세요</h3><ul><li>더 싼 요금제를 놓칠 수 있어요</li><li>이용량이 달라졌을 수 있어요</li></ul></div>
 <div class="blk chk"><h3>이것을 확인하세요</h3><ul><li>현재 월 요금</li><li>매달 남는 데이터 양</li></ul></div>
 <button class="swap" data-to="A">이용량 맞으면 변경 쪽도 보기</button></div>
-<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend">글에서 자세히 보기</a></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend/224509112586">글에서 자세히 보기</a></div>
 <p class="note">안내 시기와 방법은 통신사마다 일부 달라요. 가입한 통신사의 안내를 확인하세요.</p><div class="foot">달스경제</div></div><div class="toast" id="toast"></div>
 <script>
-const POST="https://blog.naver.com/todaystrend",Q="최적요금제, 바꿀까요?";const $=s=>document.querySelector(s);
+const POST="https://blog.naver.com/todaystrend/224509112586",Q="최적요금제, 바꿀까요?";const $=s=>document.querySelector(s);
 function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
 document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
 document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
