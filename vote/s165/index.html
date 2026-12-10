@@ -37,10 +37,10 @@ h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-brea
 <div class="blk warn"><h3>이런 경우엔 다시 생각하세요</h3><ul><li>새벽에 추워서 깨는 분</li><li>20,000mAh 하나로 밤새려는 분</li></ul></div>
 <div class="blk chk"><h3>사기 전 체크리스트</h3><ul><li>W × 2 ÷ 0.8 값을 구했나요?</li><li>220V 콘센트 출력이 있나요?</li><li>설명서에 사용 방법이 있나요?</li></ul></div>
 <button class="swap" data-to="A">밤새 8시간 쪽도 보기</button></div>
-<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw">글에서 확인할 점 보기</a></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw/224509152080">글에서 확인할 점 보기</a></div>
 <p class="note">일반 정보이고 소비전력·효율·시간은 가정한 값이라 실제와 달라요. 장판과 파워뱅크 설명서를 먼저 확인하세요.</p><div class="foot">따져주는 언니</div></div><div class="toast" id="toast"></div>
 <script>
-const POST="https://blog.naver.com/silvercaw",Q="캠핑 전기장판, 밤새 vs 자기 전 2시간?";const $=s=>document.querySelector(s);
+const POST="https://blog.naver.com/silvercaw/224509152080",Q="캠핑 전기장판, 밤새 vs 자기 전 2시간?";const $=s=>document.querySelector(s);
 function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
 document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
 document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
