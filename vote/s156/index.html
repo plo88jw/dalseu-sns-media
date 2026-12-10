@@ -37,10 +37,10 @@ h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-brea
 <div class="blk warn"><h3>이런 경우엔 다시 생각하세요</h3><ul><li>월 절감액이 커서 미루면 손해인 분</li><li>할인 조건이 곧 끝나는 분</li></ul></div>
 <div class="blk chk"><h3>갈아타기 전 체크리스트</h3><ul><li>손익분기 개월 수를 계산했나요?</li><li>가족 전체 요금으로 비교했나요?</li><li>약정 만료일을 확인했나요?</li></ul></div>
 <button class="swap" data-to="A">지금 번호이동 쪽도 보기</button></div>
-<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw">글에서 확인할 점 보기</a></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/silvercaw/224507941674">글에서 확인할 점 보기</a></div>
 <p class="note">일반 정보이고 사업자마다 달라요. 약정·반환금·할부금은 기존 통신사에서 먼저 확인하세요. 계산 금액은 가정한 값이에요.</p><div class="foot">따져주는 언니</div></div><div class="toast" id="toast"></div>
 <script>
-const POST="https://blog.naver.com/silvercaw",Q="알뜰폰, 바로 갈까 정리 후 갈까?";const $=s=>document.querySelector(s);
+const POST="https://blog.naver.com/silvercaw/224507941674",Q="알뜰폰, 바로 갈까 정리 후 갈까?";const $=s=>document.querySelector(s);
 function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
 document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
 document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
