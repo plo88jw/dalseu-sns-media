@@ -127,8 +127,8 @@ def ig_wait(cid, tries=80):
 
 
 def check_reel(it):
-    if not re.search(r"blog\.naver\.com/todaystrend/\d+", it.get("caption", "")):
-        raise Fail("캡션에 블로그 글 주소(blog.naver.com/todaystrend/글번호) 없음")
+    if not re.search(r"blog\.naver\.com/(?:todaystrend|silvercaw)/\d+", it.get("caption", "")):
+        raise Fail("캡션에 블로그 글 주소(blog.naver.com/todaystrend 또는 silvercaw/글번호) 없음")
     if not it.get("video_url") or not it.get("cover_url"):
         raise Fail("영상/커버 주소 없음")
     if not it.get("cover_checked"):
