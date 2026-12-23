@@ -37,10 +37,10 @@ h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-brea
 <div class="blk warn"><h3>이런 점은 조심하세요</h3><ul><li>지원 다음 달부터는 직접 보험료를 내요</li><li>보험료는 정한 소득 기준에 따라 달라요</li></ul></div>
 <div class="blk chk"><h3>이것을 확인하세요</h3><ul><li>매달 낼 수 있는 금액</li><li>부모님이 도와줄 범위</li></ul></div>
 <button class="swap" data-to="A">지원만 받기 쪽도 보기</button></div>
-<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend">글에서 자세히 보기</a></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend/224519558224">글에서 자세히 보기</a></div>
 <p class="note">금액과 일정은 신청 시점 안내에 따라 달라질 수 있어요. 신청 전에 1355나 공단 홈페이지에서 확인하세요.</p><div class="foot">달스경제</div></div><div class="toast" id="toast"></div>
 <script>
-const POST="https://blog.naver.com/todaystrend",Q="첫 보험료, 어떻게?";const $=s=>document.querySelector(s);
+const POST="https://blog.naver.com/todaystrend/224519558224",Q="첫 보험료, 어떻게?";const $=s=>document.querySelector(s);
 function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
 document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
 document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
