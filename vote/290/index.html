@@ -37,10 +37,10 @@ h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-brea
 <div class="blk warn"><h3>이런 점은 조심하세요</h3><ul><li>대출을 쓰면 이자를 내야 할 수 있어요</li><li>당장 쓸 목돈이 부족할 수 있어요</li></ul></div>
 <div class="blk chk"><h3>이것을 확인하세요</h3><ul><li>대출 가능 금액과 이자</li><li>퇴직연금 잔액</li></ul></div>
 <button class="swap" data-to="A">중도인출 쪽도 보기</button></div>
-<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend">글에서 자세히 보기</a></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend/224519558744">글에서 자세히 보기</a></div>
 <p class="note">세금은 돈의 종류와 사유, 나이에 따라 달라요. 빼기 전에 가입한 금융회사에서 예상 세금을 확인하세요.</p><div class="foot">달스경제</div></div><div class="toast" id="toast"></div>
 <script>
-const POST="https://blog.naver.com/todaystrend",Q="퇴직연금, 뺄까?";const $=s=>document.querySelector(s);
+const POST="https://blog.naver.com/todaystrend/224519558744",Q="퇴직연금, 뺄까?";const $=s=>document.querySelector(s);
 function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
 document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
 document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
