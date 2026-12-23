@@ -37,10 +37,10 @@ h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-brea
 <div class="blk warn"><h3>이런 점은 조심하세요</h3><ul><li>덜 뗐다면 더 내야 할 수 있어요</li><li>환급받기 전까지는 먼저 낸 상태예요</li></ul></div>
 <div class="blk chk"><h3>이것을 확인하세요</h3><ul><li>올해 총급여와 공제 항목</li><li>성과급을 받은 달과 금액</li></ul></div>
 <button class="swap" data-to="A">명세서부터 쪽도 보기</button></div>
-<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend">글에서 자세히 보기</a></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend/224516408864">글에서 자세히 보기</a></div>
 <p class="note">원천징수 금액과 최종 세금은 가족 수·공제에 따라 달라요. 정확한 금액은 회사 급여 담당자나 홈택스에서 확인하세요.</p><div class="foot">달스경제</div></div><div class="toast" id="toast"></div>
 <script>
-const POST="https://blog.naver.com/todaystrend",Q="성과급 세금, 어떻게?";const $=s=>document.querySelector(s);
+const POST="https://blog.naver.com/todaystrend/224516408864",Q="성과급 세금, 어떻게?";const $=s=>document.querySelector(s);
 function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
 document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
 document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
