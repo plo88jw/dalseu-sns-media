@@ -37,10 +37,10 @@ h1{font-size:26px;line-height:1.35;text-align:center;margin:8px 0 20px;word-brea
 <div class="blk warn"><h3>이런 점은 조심하세요</h3><ul><li>일시금을 받으면 임의계속가입을 할 수 없어요</li><li>받은 뒤에는 선택을 바꾸기 어려워요</li></ul></div>
 <div class="blk chk"><h3>이것을 확인하세요</h3><ul><li>가입기간 10년 충족 여부</li><li>1355 상담으로 가능 여부</li></ul></div>
 <button class="swap" data-to="A">이어서 내기 쪽도 보기</button></div>
-<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend">글에서 자세히 보기</a></div>
+<div class="btns"><button class="btn pri" id="share">이 글 공유하기</button><a class="btn" href="https://blog.naver.com/todaystrend/224516415394">글에서 자세히 보기</a></div>
 <p class="note">가입 자격과 보험료는 개인 상황에 따라 달라요. 신청 전에 국민연금공단에서 확인하세요.</p><div class="foot">달스경제</div></div><div class="toast" id="toast"></div>
 <script>
-const POST="https://blog.naver.com/todaystrend",Q="60세 이후, 어떻게?";const $=s=>document.querySelector(s);
+const POST="https://blog.naver.com/todaystrend/224516415394",Q="60세 이후, 어떻게?";const $=s=>document.querySelector(s);
 function pick(c){document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("on",o.dataset.c===c));document.querySelectorAll(".res").forEach(r=>r.classList.toggle("on",r.dataset.c===c));$("#hint").style.display="none";const e=document.querySelector('.res[data-c="'+c+'"]');if(e)e.scrollIntoView({behavior:"smooth",block:"nearest"})}
 document.querySelectorAll(".opt").forEach(o=>o.addEventListener("click",()=>pick(o.dataset.c)));
 document.querySelectorAll(".swap").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.to)));
